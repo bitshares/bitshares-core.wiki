@@ -14,8 +14,7 @@ BitShares-Core Build Instructions for macOS
 
 4. Install dependencies:
    ```
-   brew install cmake git openssl autoconf automake libtool
-   brew link --force openssl
+   brew install cmake git autoconf automake libtool
    ```
 
    Note:
@@ -38,10 +37,13 @@ BitShares-Core Build Instructions for macOS
 
 
    * OpenSSL:
-     As of writing, we support the latest OpenSSL in brew. You may have an older version of OpenSSL than is required. If so, have brew get the latest:
+     As of writing, the latest OpenSSL in brew is OpenSSL v3, unfortunately it is not supported by us. You may install an older version of OpenSSL with brew:
      ```
-     brew upgrade openssl
-     brew link --force openssl
+     brew install openssl@1.1
+     ```
+     If necessary, link it as the default openssl library:
+     ```
+     brew link --force --overwrite openssl@1.1
      ```
 
 5. *Optional.* To support importing Bitcoin wallet files:
@@ -70,7 +72,7 @@ BitShares-Core Build Instructions for macOS
    Note:
    To compile with non-default versions of Boost and/or OpenSSL, we need to tell cmake where these libraries are. Instead of the "cmake ." mentioned above, we use (for example):
    ```
-   cmake -DBOOST_ROOT=/usr/local/opt/boost@1.69 -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl .
+   cmake -DBOOST_ROOT=/usr/local/opt/boost@1.69 -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl@1.1 .
    ```
    and then proceed with the normal
    ```
