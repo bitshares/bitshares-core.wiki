@@ -15,7 +15,7 @@ cmake -DBOOST_ROOT=~/boost160 .
 * [[macOS|Building-on-macOS]]
 * [[Windows|BUILD_WIN32]]
 * [[Reproducible builds with Gitian for Linux, macOS and Windows|https://github.com/bitshares/bitshares-gitian]]
-* [[Web and light wallets|https://github.com/bitshares/bitshares-ui]]
+* [[Web wallet and light wallet|https://github.com/bitshares/bitshares-ui]]
 
 ### Nodes
 
