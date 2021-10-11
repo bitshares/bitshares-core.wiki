@@ -3,12 +3,22 @@ New and updated developer information can be found at [Bitshares Developer Porta
 * [[quick tips for devs]]
 
 ### Building
-**BitShares requires a 64-bit operating system to build.**
+**BitShares-Core requires a 64-bit operating system to build.**
 
-**BitShares requires a [Boost](http://www.boost.org/) version in the range [1.58, 1.74].** Versions earlier than 1.58 are NOT supported. Newer versions may work, but have not been tested. If your system Boost version is not supported, then you will need to manually build a supported version of Boost and specify it to CMake using `-DBOOST_ROOT`, E.G.
+**BitShares-Core requires the [Boost](https://www.boost.org/) version in the range of [1.58, 1.74].** Versions earlier than 1.58 are NOT supported. Newer versions may work, but have not been tested. If your system Boost version is not supported, you need to manually provide a supported version of Boost and specify it to CMake using `-DBOOST_ROOT`, E.G.
 
 ```
 cmake -DBOOST_ROOT=~/boost160 .
+```
+
+**BitShares-Core requires the [OpenSSL](https://openssl.org/) version of the `1.0.x` or `1.1.x` series.** OpenSSL v3 and newer are NOT supported. If your system OpenSSL version is newer, you need to manually provide an older version of OpenSSL and specify it to CMake using `-DOPENSSL_INCLUDE_DIR`, `-DOPENSSL_SSL_LIBRARY`, and `-DOPENSSL_CRYPTO_LIBRARY`, or `-DOPENSSL_ROOT_DIR`, E.G.
+
+```
+cmake -DOPENSSL_INCLUDE_DIR=/usr/include/openssl-1.0 -DOPENSSL_SSL_LIBRARY=/usr/lib/openssl-1.0/libssl.so -DOPENSSL_CRYPTO_LIBRARY=/usr/lib/openssl-1.0/libcrypto.so .
+```
+or
+```
+cmake -DOPENSSL_ROOT_DIR=/usr/local/openssl-1.1 .
 ```
 
 * [[Ubuntu (64-bit) Linux|BUILD_UBUNTU]]
