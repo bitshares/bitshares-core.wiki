@@ -41,7 +41,9 @@ for these additional needs:
        before creating a PR.
     5. Merges are always done as real merges, not as fast-forwards, and not
        squashed.
-3. Core devs coordinate regular merges from "develop" into "hardfork".
+    6. For each branch, maintain a correct `sonar.branch.target` value in the
+       `sonar-project.properties` file until we develop a script to maintain it.
+3. Core developers coordinate regular merges from "develop" into "hardfork".
 4. Both "develop" and "hardfork" should always remain compatible with mainnet,
    i. e. a full replay must be possible.
    * the planned version is set in the `sonar-project.properties` file
