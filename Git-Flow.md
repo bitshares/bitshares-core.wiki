@@ -68,26 +68,28 @@ For a release,
    testnet branch.
 5. The "testnet" branch is tagged as test-<i>version</i>. A pre-release is
    created for that tag, with a link to the draft release notes.
-   Create binaries for Linux, macOS and Windows with
-    [bitshares-gitian](https://github.com/bitshares/bitshares-gitian) and
-   upload them to the pre-release page.
+   * Create binaries for Linux, macOS and Windows with
+     [bitshares-gitian](https://github.com/bitshares/bitshares-gitian) and
+     upload them to the pre-release page.
+   * A Docker image should be built and pushed to Docker Hub automatically
+     by Github Actions. Check it.
 6. Bugfixes for the release are created on the "release" branch and merged into
    "testnet". Additional test-<i>version</i>s are tagged as needed.
+   Additional pre-releases too.
 7. After sufficient testing, the release must be approved. In the case of a
    hardfork release, witness approval is required.
 8. After approval, a *version* will be decided. If it is a hardfork release,
    the mainnet hardfork date is decided and set in the "release" branch.
-9. Bump docs sub-module which links to wiki.
+9. Bump docs sub-module which links to wiki in the "release" branch.
 10. Update Doxyfile with the planned version in the "release" branch.
 11. Update CONTRIBUTORS.txt in the "release" branch according to instructions
     inside. Update the CONTRIBUTORS.txt file in FC too, and bump FC if needed.
 12. The "release" branch is merged into "master", and a *version* tag is created
     on "master". Create the tag by git command line and push to github.
     This is needed for Docker to catch the new tag.
-  * Note: normally, a docker build will be triggered automatically in docker
-    hub after the tag is pushed. If it did not trigger, add the *explicit* tag
-    name (but not a *regex* tag name) in docker hub and manually trigger the
-    build. The new tag name can be removed after the build is finished.
+  * Note: normally, a docker build will be triggered automatically in Github
+    Actions after the tag is pushed, and a new Docker image will be pushed to
+    Docker Hub when it's done.
 13. Create binaries for Linux, macOS and Windows with
     [bitshares-gitian](https://github.com/bitshares/bitshares-gitian).
   * Note 1: some license files are stored in bitshares-gitian. If any of
@@ -152,11 +154,14 @@ taken:
    into "master" when creating the broken release version.
 2. The "release" branch is merged into "master", and a *version* tag is created
    on "master".
+   * A new Docker image will be built and pushed to Docker Hub automatically.
 3. Witnesses update to the new *version*, and production continues.
 4. A unit test is created on "develop" that reproduces the problem.
 5. The "release" branch is merged into "develop", and it is verified that the
    fix resolves the problem, by running the unit test.
-6. The "release" branch is merged into "hardfork" and "testnet".
+6. Follow the normal release workflow to create a release, upload binaries,
+   update docs and etc.
+7. The "release" branch is merged into "hardfork" and "testnet".
 
 ## How To Update the README.md
 
