@@ -87,27 +87,27 @@ For a release,
 12. The "release" branch is merged into "master", and a *version* tag is created
     on "master". Create the tag by git command line and push to github.
     This is needed for Docker to catch the new tag.
-  * Note: normally, a docker build will be triggered automatically in Github
-    Actions after the tag is pushed, and a new Docker image will be pushed to
-    Docker Hub when it's done.
+    * Note: normally, a docker build will be triggered automatically in Github
+      Actions after the tag is pushed, and a new Docker image will be pushed to
+      Docker Hub when it's done.
 13. Create binaries for Linux, macOS and Windows with
     [bitshares-gitian](https://github.com/bitshares/bitshares-gitian).
-  * Note 1: some license files are stored in bitshares-gitian. If any of
-    them changed, need to update the copy in bitshares-gitian.
-  * Note 2: we may like to update libraries in bitshares-gitian, E.G. OpenSSL
-    and Curl may have new releases.
+    * Note 1: some license files are stored in bitshares-gitian. If any of
+      them changed, need to update the copy in bitshares-gitian.
+    * Note 2: we may like to update libraries in bitshares-gitian, E.G. OpenSSL
+      and Curl may have new releases.
 14. Create the release on Github by attaching the prepared release notes to the
     tag, attach the binaries and add checksums of the binaries in the release
     notes.
 15. Update online code documentation by using updated `Doxyfile` as config file
     in the `master` branch.
-  * Send pull request to https://github.com/bitshares/doxygen.bitshares.org with
-    new content in html format.
-    * Note: the HTML files are hosted on Github Pages, thus the `CNAME` file in
-    the target directory need to be kept. 
-    * Note: need to edit `index.html`, remove the "Build Status" CI badges.
-  * Send pull request to https://github.com/bitshares/dev.bitshares.works with
-    new content in xml format.
+    * Send pull request to https://github.com/bitshares/doxygen.bitshares.org with
+      new content in html format.
+      * Note: the HTML files are hosted on Github Pages, thus the `CNAME` file in
+        the target directory need to be kept. 
+      * Note: need to edit `index.html`, remove the "Build Status" CI badges.
+    * Send pull request to https://github.com/bitshares/dev.bitshares.works with
+      new content in xml format.
 16. Update date of last core [download page of bitshares.org site](
     https://github.com/bitshares/bitshares.org/blob/master/download.php).
 17. The "release" branch is merged back into "develop" and "hardfork".
