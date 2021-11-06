@@ -153,7 +153,7 @@ branch. That is OK. But for publishing the fix, the following steps should be
 taken:
 
 1. The fix is applied to the version of the "release" branch that was merged
-   into "master" when creating the broken release version.
+   into "master" when creating the broken release version via pull requests.
 2. The "release" branch is merged into "master", and a *version* tag is created
    on "master".
    * A new Docker image will be built and pushed to Docker Hub automatically.
@@ -169,9 +169,14 @@ taken:
 
 In general we want changes in the README to be visible fast in `master`.
 
-1. Update the README.md of the `release` candidate.
-2. Merge `release` into `master`.
+1. If the `release` branch contains changes that we don't want to merge into
+   `master` yet, create a new branch from the version of the latest `release`
+   branch that was merged into `master`, and update the README.md file in the
+   new branch via pull requests. Otherwise, update the README.md file in the
+   `release` branch via pull requests.
+2. If created a new branch in the last step, merge the new branch into `release`
+   and `master`. Otherwise, merge `release` into `master`.
 3. Merge `release` back into `develop`.
-4. Merge `release` into `testnet` and/or merge `develop` into `hardfork`
-   if changes need to be visible in the branches, or wait until these merges
+4. Merge `release` into `testnet` and/or merge `develop` into `hardfork` if
+   changes need to be visible in the branches, or wait until these merges
    occur naturally.
