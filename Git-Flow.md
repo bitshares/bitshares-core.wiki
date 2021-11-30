@@ -110,8 +110,8 @@ For a release,
       * Note: need to edit `index.html`, remove the "Build Status" CI badges.
     * Send pull request to https://github.com/bitshares/dev.bitshares.works with
       new content in xml format.
-16. Update date of last core [download page of bitshares.org site](
-    https://github.com/bitshares/bitshares.org/blob/master/download.php).
+16. <del>Update date of last core [download page of bitshares.org site](
+    https://github.com/bitshares/bitshares.org/blob/master/download.php).</del>
 17. The "release" branch is merged back into "develop" and "hardfork".
 18. The "release" branch is merged into "testnet". This will produce a merge
     conflict for the hardfork dates, which must be resolved without changing the
