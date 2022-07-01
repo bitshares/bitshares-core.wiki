@@ -152,18 +152,26 @@ Presumably the developer who creates the fix will work on his private master
 branch. That is OK. But for publishing the fix, the following steps should be
 taken:
 
-1. The fix is applied to the version of the "release" branch that was merged
-   into "master" when creating the broken release version via pull requests.
-2. The "release" branch is merged into "master", and a *version* tag is created
-   on "master".
+1. Find the version of the "release" branch that was merged into "master"
+   when creating the broken release version, name it "old-release".
+2. The fix is applied to "old-release" via pull requests.
+3. The new "old-release" branch (with the fix) is merged into "master", and
+   a *version* tag is created on "master".
    * A new Docker image will be built and pushed to Docker Hub automatically.
-3. Witnesses update to the new *version*, and production continues.
-4. A unit test is created on "develop" that reproduces the problem.
-5. The "release" branch is merged into "develop", and it is verified that the
-   fix resolves the problem, by running the unit test.
-6. Follow the normal release workflow to create a release, upload binaries,
+4. Witnesses update to the new *version*, and production continues.
+5. A unit test is created on the original "old-release" (without the fix)
+   that reproduces the problem.
+6. The two "old-release" branches (one with the fix and the other with the
+   unit test) are merged, and it is verified that the fix resolves the
+   problem, by running the unit test.
+7. Follow the normal release workflow to create a release, upload binaries,
    update docs and etc.
-7. The "release" branch is merged into "hardfork" and "testnet".
+8. The new "old-release" branch (with both the fix and the unit test) is
+   merged into "testnet". Follow the normal workflow to create a testnet
+   release.
+9. The new "old-release" branch (with both the fix and the unit test) is
+   merged back into "develop", and if needed, into "hardfork" and the
+   current "release".
 
 ## How To Update the README.md
 
