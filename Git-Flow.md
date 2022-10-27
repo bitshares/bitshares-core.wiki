@@ -60,6 +60,7 @@ For a release,
    2. FC version usually has been bumped already during development, but it
    doesn't harm if check again.
    3. Check version in the `sonar-project.properties` file
+   4. May need to bump baseimage version in Dockerfile
 1. A "release" branch is created based on "develop" or "hardfork".
 2. A draft of release notes is prepared as a Github issue, with links to issues
    and pull requests, and info that users might have interest in.
@@ -71,6 +72,12 @@ For a release,
    * Create binaries for Linux, macOS and Windows with
      [bitshares-gitian](https://github.com/bitshares/bitshares-gitian) and
      upload them to the pre-release page.
+     * Note 1: some license files are stored in bitshares-gitian. If any of
+       them changed, need to update the copy in bitshares-gitian.
+     * Note 2: we may like to update libraries in bitshares-gitian, E.G. OpenSSL
+       and Curl may have new releases.
+     * Note 3: create a new branch in bitshares-gitian for each new release or
+       pre-release of bitshares-core.
    * A Docker image should be built and pushed to Docker Hub automatically
      by Github Actions. Check it.
 6. Bugfixes for the release are created on the "release" branch and merged into
