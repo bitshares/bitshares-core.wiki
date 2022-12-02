@@ -80,6 +80,7 @@ For a release,
        pre-release of bitshares-core.
    * A Docker image should be built and pushed to Docker Hub automatically
      by Github Actions. Check it.
+     Link: https://hub.docker.com/r/bitshares/bitshares-core
 6. Bugfixes for the release are created on the "release" branch and merged into
    "testnet". Additional test-<i>version</i>s are tagged as needed.
    Additional pre-releases too.
@@ -94,9 +95,11 @@ For a release,
 12. The "release" branch is merged into "master", and a *version* tag is created
     on "master". Create the tag by git command line and push to github.
     This is needed for Docker to catch the new tag.
-    * Note: normally, a docker build will be triggered automatically in Github
+    * Note 1: normally, a docker build will be triggered automatically in Github
       Actions after the tag is pushed, and a new Docker image will be pushed to
       Docker Hub when it's done.
+    * Note 2: The project description on Docker Hub is not updated automatically.
+      Edit it manually (copy and modify from README.md) if needed.
 13. Create binaries for Linux, macOS and Windows with
     [bitshares-gitian](https://github.com/bitshares/bitshares-gitian).
     * Note 1: some license files are stored in bitshares-gitian. If any of
