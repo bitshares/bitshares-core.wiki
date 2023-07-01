@@ -61,6 +61,7 @@ For a release,
    doesn't harm if check again.
    3. Check version in the `sonar-project.properties` file
    4. May need to bump baseimage version in Dockerfile
+   5. Check reflection with `doxygen && programs/build_helpers/check_reflect.py`
 1. A "release" branch is created based on "develop" or "hardfork".
 2. A draft of release notes is prepared as a Github issue, with links to issues
    and pull requests, and info that users might have interest in.
