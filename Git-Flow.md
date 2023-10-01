@@ -114,10 +114,10 @@ For a release,
     notes.
 15. Update online code documentation by using updated `Doxyfile` as config file
     in the `master` branch.
-    * Send pull request to https://github.com/bitshares/doxygen.bitshares.org with
+    * Send pull request to https://github.com/bitshares/doxygen with
       new content in html format.
-      * Note: the HTML files are hosted on Github Pages, thus the `CNAME` file in
-        the target directory need to be kept. 
+      * Note: the HTML files are hosted on Github Pages, if there is a `CNAME`
+         file in the target directory, need to keep it. 
       * Note: need to edit `index.html`, remove the "Build Status" CI badges.
     * Send pull request to https://github.com/bitshares/dev.bitshares.works with
       new content in xml format.
