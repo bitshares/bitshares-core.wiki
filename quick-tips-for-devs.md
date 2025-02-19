@@ -2,8 +2,8 @@
 
 This guide is intended for developers who will be using the existing BitShares Core platform.  Detailed documentation can be found at the following resources.
 
-- [Developer documentation](https://dev.bitshares.works)
-- [General Documentation](https://how.bitshares.works/)
+- [Developer documentation](https://docs.bitshares.dev)
+- [General Documentation](https://docs.bitshares.eu/)
 
 Quick tips for common developer actions are linked to below.
 
@@ -25,54 +25,54 @@ Quick tips for common developer actions are linked to below.
 
 # <div id="accounts"/> Accounts, Permissions, and Authorities
 
-- [About Accounts](https://dev.bitshares.works/en/master/bts_guide/accounts/index_account.html)
-- [About Account Permissions](https://dev.bitshares.works/en/master/bts_guide/accounts/bts_permissions.html)
+- [About Accounts](https://docs.bitshares.dev/en/master/bts_guide/accounts/index_account.html)
+- [About Account Permissions](https://docs.bitshares.dev/en/master/bts_guide/accounts/bts_permissions.html)
 - [About Dynamic Account Permissions](https://bitshares.org/technology/dynamic-account-permissions/)
-- [About Multi-Signature Authorities](https://dev.bitshares.works/en/master/bts_guide/accounts/bts_multi-sign.html#bts-multi-sign)
-- [How to change account authority thresholds (GUI)](https://dev.bitshares.works/en/master/bts_guide/accounts/bts_permissions.html#permissions-in-wallet-settings)
-- [How to register an account](https://dev.bitshares.works/en/master/bts_guide/accounts/account-create.html#create-account-dev-cli)
-- [How to import a GUI-wallet account into the CLI-wallet](https://dev.bitshares.works/en/master/bts_guide/tutorials/cli_import_guiwallet_account.html#howto-import-gui-wallet-account-cli)
-- [How to generate a random key in the CLI](https://dev.bitshares.works/en/master/api/namespaces/wallet.html?highlight=suggest#classgraphene_1_1wallet_1_1utility_1a2c813fc0587d67ed483372ff38bb5273)
+- [About Multi-Signature Authorities](https://docs.bitshares.dev/en/master/bts_guide/accounts/bts_multi-sign.html#bts-multi-sign)
+- [How to change account authority thresholds (GUI)](https://docs.bitshares.dev/en/master/bts_guide/accounts/bts_permissions.html#permissions-in-wallet-settings)
+- [How to register an account](https://docs.bitshares.dev/en/master/bts_guide/accounts/account-create.html#create-account-dev-cli)
+- [How to import a GUI-wallet account into the CLI-wallet](https://docs.bitshares.dev/en/master/bts_guide/tutorials/cli_import_guiwallet_account.html#howto-import-gui-wallet-account-cli)
+- [How to generate a random key in the CLI](https://docs.bitshares.dev/en/master/api/namespaces/wallet.html?highlight=suggest#classgraphene_1_1wallet_1_1utility_1a2c813fc0587d67ed483372ff38bb5273)
 
 
 # <div id="standard-transactions"/> Standard Transactions
 
 Transactions allow multiple operations to be performed atomically within BitShares
 
-- [How to construct a transaction](https://dev.bitshares.works/en/master/bts_guide/tutorials/construct-transaction.html#manually-construct-transaction) in the [CLI wallet](#CLI)
-- [Tips about transactions](https://dev.bitshares.works/en/master/bts_guide/tutorials/index.html#transfer-transactions)
+- [How to construct a transaction](https://docs.bitshares.dev/en/master/bts_guide/tutorials/construct-transaction.html#manually-construct-transaction) in the [CLI wallet](#CLI)
+- [Tips about transactions](https://docs.bitshares.dev/en/master/bts_guide/tutorials/index.html#transfer-transactions)
 
 
 # <div id="proposed-transactions"/> Proposed Transactions
 
 Proposed transaction are useful for performing actions on the blockchain that require approval of multiple accounts.
 
-- [About Proposed Transactions](https://dev.bitshares.works/en/master/knowledge_base/trn_proposed_transactions.html#proposed-tran)
-- [How to create a proposed transaction](https://dev.bitshares.works/en/master/bts_guide/tutorials/construct-transaction.html#manually-construct-transaction)
-- [How to approve a proposed transaction](https://dev.bitshares.works/en/master/bts_guide/tutorials/propose-transaction.html#approving-a-proposal)
+- [About Proposed Transactions](https://docs.bitshares.dev/en/master/knowledge_base/trn_proposed_transactions.html#proposed-tran)
+- [How to create a proposed transaction](https://docs.bitshares.dev/en/master/bts_guide/tutorials/construct-transaction.html#manually-construct-transaction)
+- [How to approve a proposed transaction](https://docs.bitshares.dev/en/master/bts_guide/tutorials/propose-transaction.html#approving-a-proposal)
 
 
 # <div id="user-issued-assets"/> User-Issued Assets (UIA)
 
-- [About User-Issued Assets](https://dev.bitshares.works/en/master/bts_guide/tokens/uia.html)
-- [How to create a UIA in the GUI](https://dev.bitshares.works/en/master/bts_guide/tutorials/uia-create-gui.html#creating-new-uia-gui)
-- [How to create a UIA in the CLI](https://dev.bitshares.works/en/master/bts_guide/tutorials/uia-create-manual.html#uia-create-manual) ([Example](https://github.com/bitshares/bitshares-core/wiki/Testing-HF-1268:-Market-Fee-Sharing#create-and-issue-the-uia))
-- [How to create parent.child assets](https://dev.bitshares.works/en/master/bts_guide/index_faq.html#what-about-parent-and-child-assets)
-- [How to update an existing UIA](https://dev.bitshares.works/en/master/bts_guide/tutorials/uia-update-manual.html#uia-update-manual)
+- [About User-Issued Assets](https://docs.bitshares.dev/en/master/bts_guide/tokens/uia.html)
+- [How to create a UIA in the GUI](https://docs.bitshares.dev/en/master/bts_guide/tutorials/uia-create-gui.html#creating-new-uia-gui)
+- [How to create a UIA in the CLI](https://docs.bitshares.dev/en/master/bts_guide/tutorials/uia-create-manual.html#uia-create-manual) ([Example](https://github.com/bitshares/bitshares-core/wiki/Testing-HF-1268:-Market-Fee-Sharing#create-and-issue-the-uia))
+- [How to create parent.child assets](https://docs.bitshares.dev/en/master/bts_guide/index_faq.html#what-about-parent-and-child-assets)
+- [How to update an existing UIA](https://docs.bitshares.dev/en/master/bts_guide/tutorials/uia-update-manual.html#uia-update-manual)
 - [How can the issuer issue a UIA](https://github.com/bitshares/bitshares-core/wiki/Testing-HF-1268:-Market-Fee-Sharing#asset-owner-issue-the-asset)
 - [How can the issuer retract a UIA](https://steemit.com/bitshares/@xeroc/how-the-issuer-of-an-iouuia-can-transfer-assets-back-to-himself)
-- [How can the issuer burn a UIA (CLI)](https://dev.bitshares.works/en/master/api/wallet_api.html?highlight=burn#reserve-asset)
+- [How can the issuer burn a UIA (CLI)](https://docs.bitshares.dev/en/master/api/wallet_api.html?highlight=burn#reserve-asset)
 
 
 # <div id="vesting-balances"/> Vesting Balances
 
-- [About vesting balances](https://dev.bitshares.works/en/master/bts_guide/accounts/vesting_balances.html?highlight=vesting)
+- [About vesting balances](https://docs.bitshares.dev/en/master/bts_guide/accounts/vesting_balances.html?highlight=vesting)
 - [Example of vesting balances with CryptoBridge](https://crypto-bridge.org/2018/10/09/what-it-means-to-stake/)
-- [How to create vesting balance](https://dev.bitshares.works/en/master/components/lib_operations.html?highlight=vesting#vesting-balance-create-operation)
-- [How to check a vesting balance](https://dev.bitshares.works/en/master/bts_guide/tutorials/vesting-list.html#list-vesting-balances)
+- [How to create vesting balance](https://docs.bitshares.dev/en/master/components/lib_operations.html?highlight=vesting#vesting-balance-create-operation)
+- [How to check a vesting balance](https://docs.bitshares.dev/en/master/bts_guide/tutorials/vesting-list.html#list-vesting-balances)
 - [Example of supplementing payouts for vesting balances](https://cryptobridge.freshdesk.com/support/solutions/articles/35000061225-how-will-funds-be-distributed-)
-- [How to claim a vesting balance (CLI)](https://dev.bitshares.works/en/master/bts_guide/tutorials/vesting-claim.html#claiming-vesting-balance)
-- [How to claim a vesting balance (GUI Wallet)](https://dev.bitshares.works/en/master/bts_guide/accounts/vesting_balances.html?highlight=vesting#claiming-a-vesting-balance)
+- [How to claim a vesting balance (CLI)](https://docs.bitshares.dev/en/master/bts_guide/tutorials/vesting-claim.html#claiming-vesting-balance)
+- [How to claim a vesting balance (GUI Wallet)](https://docs.bitshares.dev/en/master/bts_guide/accounts/vesting_balances.html?highlight=vesting#claiming-a-vesting-balance)
 
 # <div id="htlc" /> Hashed Time-Lock Contracts (HTLC)
 
@@ -84,14 +84,14 @@ Proposed transaction are useful for performing actions on the blockchain that re
 ## API Calls
 
 - [How to make one-off API calls](https://github.com/bitshares/bitshares-core/wiki/API)
-- [About Remote Procedure Call API](https://dev.bitshares.works/en/master/api/rpc.html#rpc)
+- [About Remote Procedure Call API](https://docs.bitshares.dev/en/master/api/rpc.html#rpc)
 - [How to subscribe to object data with websockets](https://github.com/bitshares/bitshares-core/wiki/Websocket-Subscriptions)
 
 ## Software Clients and Libraries
 
 - [Open Source GUI Wallets](https://github.com/bitshares/awesome-bitshares#opensource-wallets)
 - Open Source Command Line Wallets
-	- [CLI Wallet (C++)](https://dev.bitshares.works/en/master/development/index_cli.html)
+	- [CLI Wallet (C++)](https://docs.bitshares.dev/en/master/development/index_cli.html)
 	- [Uptick (Python)](https://github.com/bitshares/uptick)
 - [Open Source Libraries](https://github.com/bitshares/awesome-bitshares#libraries)
 - [Open Source Tools](https://github.com/bitshares/awesome-bitshares#tools-and-scripts)
@@ -104,7 +104,7 @@ The [GUI reference wallet](https://github.com/bitshares/bitshares-ui), which is 
 
 ## <div id="CLI" /> Command Line Interface Wallet (CLI)
 
-- The [CLI Wallet (C++)](https://dev.bitshares.works/en/master/development/index_cli.html) must
+- The [CLI Wallet (C++)](https://docs.bitshares.dev/en/master/development/index_cli.html) must
 	- have been built from the [testnet branch](https://github.com/bitshares)
 	- be configured to point to a public API node by using the `-s` switch
 
