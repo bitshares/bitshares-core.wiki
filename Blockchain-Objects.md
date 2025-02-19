@@ -6,7 +6,7 @@ show how to subscribe to object changes (such as new blocks or incoming
 deposits). Afterwards, we will show how exchange may monitor their accounts and
 credit incoming funds to their corresponding users.
 
-Another helpful document can be found at this link: [BItShares Developers Portal - Blockchain Objects and their Identifiers](https://dev.bitshares.works/en/master/api/blockchain-objects-ids.html).
+Another helpful document can be found at this link: [BItShares Developers Documentation Portal - Blockchain Objects and their Identifiers](https://docs.bitshares.dev/en/master/api/blockchain-objects-ids.html).
 
 Objects
 -------
