@@ -119,7 +119,7 @@ For a release,
       * Note: the HTML files are hosted on Github Pages, if there is a `CNAME`
          file in the target directory, need to keep it. 
       * Note: need to edit `index.html`, remove the "Build Status" CI badges.
-    * Send pull request to https://github.com/bitshares/dev.bitshares.works with
+    * Send pull request to https://github.com/bitshares/docs.bitshares.dev with
       new content in xml format.
 16. <del>Update date of last core [download page of bitshares.org site](
     https://github.com/bitshares/bitshares.org/blob/master/download.php).</del>
