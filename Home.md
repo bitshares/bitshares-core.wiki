@@ -1,4 +1,4 @@
-New and updated developer information can be found at [Bitshares Developer Portal](https://dev.bitshares.works/) .
+New and updated developer information can be found at [Bitshares Developer Documentation Portal](https://docs.bitshares.dev/) .
 
 * [[quick tips for devs]]
 
@@ -71,7 +71,7 @@ cmake -DOPENSSL_ROOT_DIR=/usr/local/openssl-1.1 .
 
 ### Integration (exchanges and other businesses)
 * [[Monitoring Accounts]]
-* [[BitShares Integration Guide (Single Node Edition)|https://dev.bitshares.works/en/master/bts_guide/tutorials/exchange_single_node.html]]
+* [[BitShares Integration Guide (Single Node Edition)|https://docs.bitshares.dev/en/master/bts_guide/tutorials/exchange_single_node.html]]
 
 ### Witnesses
 * [[How to become an active witness in BitShares 2.0]]
