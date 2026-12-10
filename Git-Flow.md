@@ -74,7 +74,10 @@ For a release,
      [bitshares-gitian](https://github.com/bitshares/bitshares-gitian) and
      upload them to the pre-release page.
      * Note 1: some license files are stored in bitshares-gitian. If any of
-       them changed, need to update the copy in bitshares-gitian.
+       them changed, need to update the copy in bitshares-gitian. Other license
+       files and license-related files are copied from the bitshares-core
+       repository or the bitshares-fc repository when building with Gitian,
+       so no need to manually copy them.
      * Note 2: we may like to update libraries in bitshares-gitian, E.G. OpenSSL,
        zlib and Curl may have new releases.
      * Note 3: create a new branch in bitshares-gitian for each new release or
